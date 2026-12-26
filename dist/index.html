@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NeuroAtlas · 大脑结构交互图谱</title><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+<button class="logo" data-go="fr" aria-label="NeuroAtlas 首页"><img src="logo.svg" alt="">Neuro<span>Atlas</span></button>
+<nav><button class="active" data-go="fr"><i data-icon="box"></i>3D 图谱</button><button data-action="index"><i data-icon="book-open"></i>术语索引</button><button data-action="quiz"><i data-icon="graduation-cap"></i>知识自测</button></nav>
+<div class="hdr"><button class="search" data-action="search" aria-label="搜索"><i data-icon="search"></i><span>搜索脑区、功能或缩写</span><kbd>/</kbd></button><button data-action="saved" aria-label="我的收藏" title="我的收藏"><i data-icon="bookmark"></i></button><button data-action="help" aria-label="使用指南与资料来源" title="使用指南与资料来源"><i data-icon="circle-question-mark"></i></button></div>
+</header>
+<main>
+<section class="viewer">
+<div class="topbar"><div class="segment" id="category"></div><button id="label" data-action="label"></button></div>
+<div id="stage"><div id="shadow"></div><canvas id="brain" tabindex="0" aria-label="可旋转的大脑，拖动或按方向键改变视角"></canvas><svg id="lines" width="100%" height="100%"></svg><div id="tags"></div><div id="loading">正在载入三维图谱…</div></div>
+<div class="bottom"><div class="tools"><div id="views"></div><div class="zoompad"><button data-action="minus" aria-label="缩小"><i data-icon="minus"></i></button><span id="zoom">100%</span><button data-action="plus" aria-label="放大"><i data-icon="plus"></i></button><b></b><button data-action="reset" title="重置视角" aria-label="重置视角"><i data-icon="rotate-ccw"></i></button><button id="expand" data-action="expand" title="专注模式" aria-label="专注模式"><i data-icon="maximize"></i></button></div></div>
+<div class="hints"><span><i data-icon="hand"></i>拖动旋转</span><span><i data-icon="mouse"></i>滚轮缩放</span><span><i data-icon="mouse-pointer-click"></i>点击探索</span></div></div>
+</section>
+<aside><div id="detail"></div><footer></footer></aside>
+</main>
+<dialog id="modal"><div id="modalHead"></div><div id="body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="icons.js"></script><script src="data.js"></script><script src="brain.js"></script><script src="ui.js"></script>
+</body></html>
